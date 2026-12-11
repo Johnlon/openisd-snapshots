@@ -1,0 +1,282 @@
+[
+  {
+    "stamp": "20261211T0152Z",
+    "version": "7.0.963",
+    "kind": "release",
+    "tag": "v20261211T0152Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261211T0152Z",
+    "published": "20261211T022530Z",
+    "subject": "**929 more drivers and 11 new driver makers.** Rockford Fosgate (290), Ciare (185), SICA (101), Fane (84), RCF (81), STX (61), SB Audience (44), B2 Audio (28), Eton (26), AudioTechnology (18), and CSS (5). Volt adds 6 more drivers on net.",
+    "latest": true
+  },
+  {
+    "stamp": "20261211T0152Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261211T0152Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261211T0152Z",
+    "published": "20261211T022212Z",
+    "subject": "Build v20261211T0152Z as served on the OpenISD test site.",
+    "latest": false
+  },
+  {
+    "stamp": "20261208T0402Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261208T0402Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261208T0402Z",
+    "published": "20261208T040308Z",
+    "subject": "Internal changes only (364).",
+    "latest": false
+  },
+  {
+    "stamp": "20261208T0306Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261208T0306Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261208T0306Z",
+    "published": "20261208T030719Z",
+    "subject": "Internal changes only (363).",
+    "latest": false
+  },
+  {
+    "stamp": "20261208T0232Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261208T0232Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261208T0232Z",
+    "published": "20261208T023325Z",
+    "subject": "Internal changes only (362).",
+    "latest": false
+  },
+  {
+    "stamp": "20261208T0114Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261208T0114Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261208T0114Z",
+    "published": "20261208T011536Z",
+    "subject": "Internal changes only (361).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T2237Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T2237Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T2237Z",
+    "published": "20261207T223732Z",
+    "subject": "Internal changes only (358).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T2114Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T2114Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T2114Z",
+    "published": "20261207T211456Z",
+    "subject": "Internal changes only (357).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T2020Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T2020Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T2020Z",
+    "published": "20261207T202111Z",
+    "subject": "Internal changes only (356).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T2014Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T2014Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T2014Z",
+    "published": "20261207T201604Z",
+    "subject": "Internal changes only (355).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T1915Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T1915Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T1915Z",
+    "published": "20261207T191558Z",
+    "subject": "Internal changes only (355).",
+    "latest": false
+  },
+  {
+    "stamp": "20261207T1323Z",
+    "version": "",
+    "kind": "snap",
+    "tag": "snap-20261207T1323Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/snap-20261207T1323Z",
+    "published": "20261207T132347Z",
+    "subject": "Internal changes only (341).",
+    "latest": false
+  },
+  {
+    "stamp": "20261130T1658Z",
+    "version": "7.0.962",
+    "kind": "release",
+    "tag": "v20261130T1658Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261130T1658Z",
+    "published": "20261130T170130Z",
+    "subject": "Keep project messages compact and add a close button on phone and desktop.",
+    "latest": false
+  },
+  {
+    "stamp": "20261130T1450Z",
+    "version": "7.0.961",
+    "kind": "release",
+    "tag": "v20261130T1450Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261130T1450Z",
+    "published": "20261130T150016Z",
+    "subject": "Send feedback from the Info menu.",
+    "latest": false
+  },
+  {
+    "stamp": "20261117T1738Z",
+    "version": "7.0.960",
+    "kind": "release",
+    "tag": "v20261117T1738Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261117T1738Z",
+    "published": "20261117T173938Z",
+    "subject": "1,362 woofers from 19 makers:",
+    "latest": false
+  },
+  {
+    "stamp": "20261108T0032Z",
+    "version": "7.0.959",
+    "kind": "release",
+    "tag": "v20261108T0032Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261108T0032Z",
+    "published": "20261108T003346Z",
+    "subject": "On the desktop New Project radiator step every number box is the same width.",
+    "latest": false
+  },
+  {
+    "stamp": "20261107T0050Z",
+    "version": "7.0.958",
+    "kind": "release",
+    "tag": "v20261107T0050Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261107T0050Z",
+    "published": "20261107T005121Z",
+    "subject": "Driver catalogue rebuilt: fuller, corrected readings for almost every bundled driver.",
+    "latest": false
+  },
+  {
+    "stamp": "20261031T1739Z",
+    "version": "7.0.957",
+    "kind": "release",
+    "tag": "v20261031T1739Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261031T1739Z",
+    "published": "20261031T174058Z",
+    "subject": "Restore joined numeric controls with external warnings and model cues, improve digit and spinner entry, add Driver Info, and initialise a consistent Dummy PR.",
+    "latest": false
+  },
+  {
+    "stamp": "20261025T2233Z",
+    "version": "7.0.956",
+    "kind": "release",
+    "tag": "v20261025T2233Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261025T2233Z",
+    "published": "20261025T223455Z",
+    "subject": "The usage report now includes bundled driver identity on project opens and saves.",
+    "latest": false
+  },
+  {
+    "stamp": "20261025T2026Z",
+    "version": "7.0.955",
+    "kind": "release",
+    "tag": "v20261025T2026Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261025T2026Z",
+    "published": "20261025T202730Z",
+    "subject": "Touch scrolling over a number spinner no longer changes its value by accident. Spinner taps and holds continue to adjust the value.",
+    "latest": false
+  },
+  {
+    "stamp": "20261025T1357Z",
+    "version": "7.0.954",
+    "kind": "release",
+    "tag": "v20261025T1357Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261025T1357Z",
+    "published": "20261025T135851Z",
+    "subject": "OpenISD now updates stale phone installs automatically and includes a recovery page that preserves projects.",
+    "latest": false
+  },
+  {
+    "stamp": "20261025T0901Z",
+    "version": "7.0.953",
+    "kind": "release",
+    "tag": "v20261025T0901Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261025T0901Z",
+    "published": "20261025T090250Z",
+    "subject": "Storage warnings describe whether the browser granted persistent storage, using a separate message when the API is unsupported.",
+    "latest": false
+  },
+  {
+    "stamp": "20261016T1456Z",
+    "version": "7.0.952",
+    "kind": "release",
+    "tag": "v20261016T1456Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261016T1456Z",
+    "published": "20261016T145751Z",
+    "subject": "Emergency fix on 7.0.951.",
+    "latest": false
+  },
+  {
+    "stamp": "20261015T1542Z",
+    "version": "7.0.951",
+    "kind": "release",
+    "tag": "v20261015T1542Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261015T1542Z",
+    "published": "20261015T154349Z",
+    "subject": "Cloud sync with Google Drive. Sign in once and your projects follow you across devices. Sync runs when you save, open, or return to the app. The sync dialog lists what was sent and received, and Diagnostics keeps the history.",
+    "latest": false
+  },
+  {
+    "stamp": "20261013T1842Z",
+    "version": "",
+    "kind": "release",
+    "tag": "v20261013T1842Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261013T1842Z",
+    "published": "20261013T184344Z",
+    "subject": "On the phone, tapping anywhere outside the open chart list closes it.",
+    "latest": false
+  },
+  {
+    "stamp": "20261013T1709Z",
+    "version": "",
+    "kind": "release",
+    "tag": "v20261013T1709Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261013T1709Z",
+    "published": "20261013T171028Z",
+    "subject": "Saving no longer fails with \"Browser storage is full\" because of the app's own backups. A save that does not fit drops the oldest backups first. Backups no longer copy earlier backups, so they are a third of the size.",
+    "latest": false
+  },
+  {
+    "stamp": "20261013T1646Z",
+    "version": "",
+    "kind": "release",
+    "tag": "v20261013T1646Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261013T1646Z",
+    "published": "20261013T164710Z",
+    "subject": "Usage stats are sent again. The app's launch report was never reaching the collector from Chrome.",
+    "latest": false
+  },
+  {
+    "stamp": "20261013T1438Z",
+    "version": "",
+    "kind": "release",
+    "tag": "v20261013T1438Z",
+    "url": "https://github.com/Johnlon/openisd/releases/tag/v20261013T1438Z",
+    "published": "20261013T143939Z",
+    "subject": "The app no longer hangs on its loading screen when opened over plain http from another device.",
+    "latest": false
+  }
+]
